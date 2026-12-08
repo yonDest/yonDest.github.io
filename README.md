@@ -51,7 +51,7 @@ This is a single-page portfolio website built with HTML, CSS, Bootstrap 5, and v
 ---
 
 
-### Favorite Books' Authors
+### :rocket: Favorite Authors
 > [Fyodor Dostevsky](https://www.goodreads.com/author/list/3137322.Fyodor_Dostoevsky),
 > [Rick Riordan](https://www.goodreads.com/author/list/15872.Rick_Riordan),
 > [C.S. Lewis](https://www.goodreads.com/author/list/1069006.C_S_Lewis),
@@ -61,13 +61,14 @@ This is a single-page portfolio website built with HTML, CSS, Bootstrap 5, and v
 > [Peter Lynch](https://www.goodreads.com/author/list/18237.Peter_Lynch),
 > [Philip A. Fisher](https://www.goodreads.com/author/list/14360.Philip_A_Fisher),
 > [Seth Klarman](https://www.goodreads.com/author/list/395523.Seth_A_Klarman)
-
+<!-- 
 > [Yuri Mikhailovich Kobishchanov](https://www.goodreads.com/book/show/5098964-axum),
 > [Lars Brownworth](https://www.goodreads.com/author/list/2906082.Lars_Brownworth),
 > [Raymond Ibrahim](https://www.goodreads.com/author/list/702599.Raymond_Ibrahim)
 
 >[Olga Savin, translator for "The Way of a Pilgrim"](https://www.barnesandnoble.com/w/the-way-of-a-pilgrim-olga-savin/1100419257),
->[Benedicta Ward, translator for "The Sayings of the Desert Fathers"](https://www.christianbook.com/sayings-of-the-desert-fathers/9780879079598/pd/79592?msockid=1cfdd241087263082e86c73809486280),
+>[Benedicta Ward, translator for "The Sayings of the Desert Fathers"](https://www.christianbook.com/sayings-of-the-desert-fathers/9780879079598/pd/79592?msockid=1cfdd241087263082e86c73809486280), 
+--> 
 >[Saint Gregory of Nyssa](https://www.stmosesbookstore.org/product/the-life-of-moses/15025),
 >[Saint Augustine of Hippo](https://www.thriftbooks.com/w/confessiones-sancti-patris-nostri-augustini_augustine-of-hippo_frank-sheed/247391/#edition=14833331&idiq=46503167)
 
