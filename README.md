@@ -26,18 +26,16 @@ This is a single-page portfolio website built with HTML, CSS, Bootstrap 5, and v
 | **Books** | A curated reading list across fiction, investing, history, and religion |
 
 ---
+<!-- ## 🛠 Tech Stack of Site
 
-## 🛠 Tech Stack of Site
-
-- **HTML5** — Semantic page structure
-- **CSS3** — Custom styles and responsive layout
+- **HTML5** — Semantic page structure, **CSS3** — Custom styles and responsive layout
 - **Bootstrap 5** — Grid system, navbar, and card components
 - **JavaScript (Vanilla)** — Navbar scroll behavior
 - **Font Awesome** — Icons
 - **Formspree** — Contact form backend (no server required)
 - **Google Maps Embed API** — Location display
 
----
+--->
 
 
 ## 📌 Featured Projects
