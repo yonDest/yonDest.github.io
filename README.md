@@ -1,12 +1,10 @@
 # Yoni Desta — Portfolio Website
 
-Engineer Profile Site
-
 ---
 
 ## 🌐 Live Site
 
-> [yonidesta.com](https://yonidesta.github.io)
+> [Yoni's Site](http://yonidesta.com/)
 
 ---
 
