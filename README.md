@@ -1,4 +1,4 @@
-# Yoni Desta — Portfolio Website
+# Portfolio Website
 
 ---
 
