@@ -40,7 +40,7 @@ This is a single-page portfolio website built with HTML, CSS, Bootstrap 5, and v
 
 ## 📌 Featured Projects
 
-- **[AVR ATmega328P UART Driver]([https://github.com/yonDest/Text-Editor](https://github.com/yonDest/ATmega328P-UART-Interrupt-Driven-Ring-Buffer-Implementation)** — Bidirectional UART driver for the ATmega328P written in bare-metal C++
+- **[AVR ATmega328P UART Driver](https://github.com/yonDest/ATmega328P-UART-Interrupt-Driven-Ring-Buffer-Implementation)** — Bidirectional UART driver for the ATmega328P written in bare-metal C++
 - **[Circuit Solver](https://github.com/yonDest/Circuit-Solver)** — Impedance calculator for passive circuits
 - **[Smart Helmet](https://engineering.ucdenver.edu/...)** — Senior capstone IoT wearable project
 - **[Formula SAE Telemetry](https://github.com/yonDest/tire-temperature-system-with-infrared-sensors)** — Tire temperature sensing system for a racing team
